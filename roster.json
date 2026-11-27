@@ -13406,6 +13406,53 @@
       ],
       "description": "Friendly, trustworthy and great fun. Credits include Dream Mobile and Leeds Rhinos, plus a book reading reel.",
       "image": "https://raw.githubusercontent.com/redfacilities/rf-voice-roster/main/images/Paul.jpg"
+    },
+    {
+      "name": "Samantha Damiano",
+      "accent": "Canadian",
+      "gender": "female",
+      "age": [
+        "30s",
+        "40s"
+      ],
+      "accentGroup": [
+        "american"
+      ],
+      "languages": [
+        "english"
+      ],
+      "genres": [
+        "commercial",
+        "corporate",
+        "documentary",
+        "elearning"
+      ],
+      "genreLabels": [
+        "Commercial",
+        "Corporate",
+        "Documentary",
+        "E-Learning"
+      ],
+      "demos": [
+        {
+          "label": "Commercial Showreel",
+          "trackId": ""
+        },
+        {
+          "label": "Corporate Showreel",
+          "trackId": ""
+        },
+        {
+          "label": "E-Learning Showreel",
+          "trackId": ""
+        },
+        {
+          "label": "Explainer Showreel",
+          "trackId": ""
+        }
+      ],
+      "description": "Articulate, bright and friendly.",
+      "image": "https://raw.githubusercontent.com/redfacilities/rf-voice-roster/main/images/Samantha-Damiano.jpg"
     }
   ]
 }

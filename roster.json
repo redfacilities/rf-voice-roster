@@ -2090,33 +2090,35 @@
     },
     {
       "name": "Fiona Nimmo",
-      "accent": "Scottish North · French",
+      "accent": "Scottish",
       "gender": "female",
-      "age": "30s",
+      "age": [
+        "30s",
+        "40s"
+      ],
       "accentGroup": [
         "scottish",
         "international"
       ],
       "languages": [
-        "french"
+        "english"
       ],
       "genres": [
-        "elearning",
-        "commercial"
+        "commercial",
+        "elearning"
       ],
       "genreLabels": [
-        "E-Learning",
-        "Commercial"
+        "Commercial",
+        "E-Learning"
       ],
       "demos": [
         {
           "label": "Commercial Reel",
-          "trackId": "1469309404",
-          "url": "https://soundcloud.com/red-facilities/commercial-reel-fiona-nimmo"
+          "trackId": ""
         }
       ],
       "description": "Warm and assured, with native French. Subtle bilingual range for e-learning and commercial briefs.",
-      "image": "https://raw.githubusercontent.com/redfacilities/rf-voice-roster/main/images/fiona-nimmo.jpg"
+      "image": "https://raw.githubusercontent.com/redfacilities/rf-voice-roster/main/images/Fiona-Nimmo.jpg"
     },
     {
       "name": "Amy Alexander",
